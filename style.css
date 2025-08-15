@@ -150,10 +150,13 @@
     width: 380px;
     height: 582px;
     border-radius: 10px;
-    border: 1px solid black;
     align-items: center;
     justify-content: center;
-    flex-direction: column;
+    background-color: #C2C6D00F;
+    backdrop-filter: blur(16px);
+    box-shadow: 2px 8px 16px 0px #C2C6D00F;
+
+
 }
 
 .card-2 {
@@ -175,7 +178,7 @@
     opacity: 1;
     margin-top: 168px;
     margin-left: 214px;
-
+    z-index: 10;
 }
 
 .leaf {
@@ -184,6 +187,17 @@
     height: 200px;
     opacity: 1;
     margin-top: 1025px;
-    margin-left: 1430px;
+    margin-left: 1400px;
+    backdrop-filter: blur(27px);
+    z-index: 10;
+}
 
+.leaf-2 {
+    position: absolute;
+    width: 150px;
+    height: 120px;
+    opacity: 1;
+    margin-top: 1321px;
+    margin-left: 252px;
+    rotate: -92.61deg;
 }
