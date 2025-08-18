@@ -83,15 +83,15 @@
 
 
 .main-text3 {
-    width: 108px;
+    width: 163px;
     height: 36px;
     opacity: 1;
     font-family: "Montserrat", sans-serif;
-    font-weight: 500px;
+    font-weight: 500;
     font-size: 24px;
     line-height: 150%;
     letter-spacing: 0%;
-
+    color: #434B53;
 }
 
 .button {
@@ -152,10 +152,9 @@
     border-radius: 10px;
     align-items: center;
     justify-content: center;
-    background-color: #C2C6D00F;
-    backdrop-filter: blur(16px);
+    background-color: #fff;
     box-shadow: 2px 8px 16px 0px #C2C6D00F;
-
+    border: 1px solid #F2F6FA;
 
 }
 
